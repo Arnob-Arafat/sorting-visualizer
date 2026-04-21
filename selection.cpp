@@ -25,7 +25,7 @@ void selectionSort(std::vector<int>& v, unsigned int len, SDL_Renderer* renderer
 
         //show
         SDL_RenderPresent(renderer);
-        SDL_Delay(10);
+        SDL_Delay(100);
         
     }
 
